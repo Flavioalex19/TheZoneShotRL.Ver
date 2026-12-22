@@ -210,8 +210,13 @@ public class MatchUI : MonoBehaviour
     [Header("Zball")]
     [SerializeField] GameObject go_ZBall;
     [SerializeField] Transform transform_zBallPostionOff;
+
+    //
     //debug 
     [SerializeField] Transform debugTest;
+
+    [SerializeField] GameObject gb_newOffPanel;
+    [SerializeField] Transform t_NewPlayerInfo;
     private void Awake()
     {
         leagueManager = GameObject.Find("League/Season Manager").GetComponent<LeagueManager>();
